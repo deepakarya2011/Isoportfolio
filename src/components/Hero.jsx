@@ -3,6 +3,7 @@ import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { PROFILE, HERO_TECH_ICONS } from '../data/portfolioData'
 import { TechIcon } from '../utils/icons'
 import { LiquidGlass, GlassButton, GlassTag } from './LiquidGlass'
+import ResumeModal from './ResumeModal'
 import { HiArrowRight, HiDownload, HiPaperAirplane, HiX } from 'react-icons/hi'
 
 const TYPING_SPEED = 80
@@ -16,6 +17,7 @@ export default function Hero() {
   const [deleting, setDeleting] = useState(false)
   const [isPaused, setIsPaused] = useState(false)
   const [isProfileOpen, setIsProfileOpen] = useState(false)
+  const [isResumeOpen, setIsResumeOpen] = useState(false)
   const prefersReducedMotion = useReducedMotion()
 
   const currentRole = PROFILE.roles[roleIndex]
@@ -127,8 +129,8 @@ export default function Hero() {
                 </GlassButton>
 
                 <GlassButton
-                  href={PROFILE.resumeUrl}
-                  download
+                  type="button"
+                  onClick={() => setIsResumeOpen(true)}
                   variant="secondary"
                 >
                   <span style={{ lineHeight: 1 }}>Resume</span>
@@ -329,7 +331,14 @@ export default function Hero() {
                   </div>
 
                   <div className="profile-modal-actions">
-                    <GlassButton href={PROFILE.resumeUrl} download variant="primary">
+                    <GlassButton
+                      type="button"
+                      onClick={() => {
+                        setIsProfileOpen(false)
+                        setIsResumeOpen(true)
+                      }}
+                      variant="primary"
+                    >
                       Resume
                     </GlassButton>
                     <GlassButton href="https://www.linkedin.com/in/deepak-arya-860881276/" target="_blank" rel="noreferrer" variant="secondary">
@@ -348,6 +357,8 @@ export default function Hero() {
           </motion.div>
         )}
       </AnimatePresence>
+
+      <ResumeModal isOpen={isResumeOpen} onClose={() => setIsResumeOpen(false)} />
     </>
   )
 }

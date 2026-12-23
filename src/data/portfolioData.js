@@ -397,6 +397,63 @@ export const CERTIFICATES = [
 ]
 
 // EmailJS configuration
+export const RESUMES = [
+  {
+    id: 'fsd',
+    title: 'Full Stack MERN Developer',
+    shortLabel: 'Full Stack MERN',
+    subtitle: 'MongoDB · Express.js · React.js · Node.js · AI Integration',
+    file: '/Resume/FULL%20STACK%20MERN/Deepak-Arya-Resume(FSD).pdf',
+    downloadName: 'Deepak-Arya-Resume(FSD).pdf',
+    icon: 'layers',
+  },
+  {
+    id: 'webdev',
+    title: 'Web Developer',
+    shortLabel: 'Web Development',
+    subtitle: 'React.js · JavaScript · HTML5 · CSS3 · Responsive UI',
+    file: '/Resume/web%20dev/Deepak-Arya-Resume(WEBDEV).pdf',
+    downloadName: 'Deepak-Arya-Resume(WEBDEV).pdf',
+    icon: 'code',
+  },
+  {
+    id: 'sde',
+    title: 'Software Developer (SDE)',
+    shortLabel: 'Software',
+    subtitle: 'DSA · OOP · Full Stack · Python · Problem Solving',
+    file: '/Resume/software%20dev/Deepak-Arya-Resume(SDE).pdf',
+    downloadName: 'Deepak-Arya-Resume(SDE).pdf',
+    icon: 'terminal',
+  },
+  {
+    id: 'frontend',
+    title: 'Frontend Developer',
+    shortLabel: 'Frontend',
+    subtitle: 'React.js · React Router · Bootstrap · Modern UI/UX',
+    file: '/Resume/Frontend/Deepak-Arya-Resume(frontend).pdf',
+    downloadName: 'Deepak-Arya-Resume(frontend).pdf',
+    icon: 'device',
+  },
+  {
+    id: 'backend',
+    title: 'Backend Developer',
+    shortLabel: 'Backend',
+    subtitle: 'Node.js · Express.js · FastAPI · REST APIs · MongoDB',
+    file: '/Resume/backend/Deepak-Arya-Resume(backend).pdf',
+    downloadName: 'Deepak-Arya-Resume(backend).pdf',
+    icon: 'server',
+  },
+  {
+    id: 'aiappdev',
+    title: 'AI Application Developer',
+    shortLabel: 'AI',
+    subtitle: 'LLM APIs · Prompt Engineering · Local LLMs · Python',
+    file: '/Resume/AI%20app%20dev/Deepak-Arya-Resume(AIappdev).pdf',
+    downloadName: 'Deepak-Arya-Resume(AIappdev).pdf',
+    icon: 'brain',
+  },
+]
+
 export const EMAILJS_CONFIG = {
   serviceId: 'service_6px5ygm',
   templateId: 'template_ymvr4h4',
