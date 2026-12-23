@@ -276,29 +276,31 @@ export default function Experience() {
                   </h3>
                 </div>
 
-                <div
-                  style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: 10,
-                    marginBottom: 8,
-                    flexWrap: 'wrap',
-                  }}
-                >
-                  <FaUserTie
-                    size={14}
-                    style={{ color: 'var(--color-text-dimmer)', flexShrink: 0 }}
-                  />
-                  <span
+                {exp.company && (
+                  <div
                     style={{
-                      fontSize: 14,
-                      fontWeight: 600,
-                      color: 'var(--color-accent)',
+                      display: 'flex',
+                      alignItems: 'center',
+                      gap: 10,
+                      marginBottom: 8,
+                      flexWrap: 'wrap',
                     }}
                   >
-                    {exp.company}
-                  </span>
-                </div>
+                    <FaUserTie
+                      size={14}
+                      style={{ color: 'var(--color-text-dimmer)', flexShrink: 0 }}
+                    />
+                    <span
+                      style={{
+                        fontSize: 14,
+                        fontWeight: 600,
+                        color: 'var(--color-accent)',
+                      }}
+                    >
+                      {exp.company}
+                    </span>
+                  </div>
+                )}
 
                 {/* Meta info row */}
                 <div
@@ -522,41 +524,43 @@ export default function Experience() {
                   </div>
                 </div>
 
-                {/* Metrics Grid */}
-                <div>
-                  <h4
-                    style={{
-                      fontSize: 13.5,
-                      fontWeight: 700,
-                      fontFamily: 'var(--font-heading)',
-                      color: 'var(--color-primary-soft)',
-                      marginBottom: 12,
-                      display: 'flex',
-                      alignItems: 'center',
-                      gap: 8,
-                    }}
-                  >
-                    <FaStar size={13} />
-                    Metrics
-                  </h4>
-                  <div
-                    style={{
-                      display: 'grid',
-                      gridTemplateColumns: 'repeat(auto-fit, minmax(120px, 1fr))',
-                      gap: 10,
-                    }}
-                    className="metrics-grid"
-                  >
-                    {exp.metrics.map((m, i) => (
-                      <MetricItem
-                        key={m.label}
-                        label={m.label}
-                        value={m.value}
-                        suffix={m.suffix}
-                      />
-                    ))}
+                {/* Metrics Grid (only shown when real metrics are provided) */}
+                {exp.metrics && exp.metrics.length > 0 && (
+                  <div>
+                    <h4
+                      style={{
+                        fontSize: 13.5,
+                        fontWeight: 700,
+                        fontFamily: 'var(--font-heading)',
+                        color: 'var(--color-primary-soft)',
+                        marginBottom: 12,
+                        display: 'flex',
+                        alignItems: 'center',
+                        gap: 8,
+                      }}
+                    >
+                      <FaStar size={13} />
+                      Metrics
+                    </h4>
+                    <div
+                      style={{
+                        display: 'grid',
+                        gridTemplateColumns: 'repeat(auto-fit, minmax(120px, 1fr))',
+                        gap: 10,
+                      }}
+                      className="metrics-grid"
+                    >
+                      {exp.metrics.map((m) => (
+                        <MetricItem
+                          key={m.label}
+                          label={m.label}
+                          value={m.value}
+                          suffix={m.suffix}
+                        />
+                      ))}
+                    </div>
                   </div>
-                </div>
+                )}
               </div>
             </div>
           </motion.div>

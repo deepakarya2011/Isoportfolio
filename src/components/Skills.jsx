@@ -11,12 +11,13 @@ const fadeUp = {
 }
 
 const CATEGORY_GLOWS = {
+  Languages: '#FF8A00',
+  'AI Integration': '#FF9D1A',
   Frontend: '#FF8A00',
   Backend: '#FF9D1A',
   Database: '#FF9D1A',
-  Mobile: '#FF8A00',
   Tools: '#FF8A00',
-  Other: '#FF9D1A',
+  Concepts: '#FF9D1A',
 }
 
 export default function Skills() {

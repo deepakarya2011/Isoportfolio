@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { HIGHLIGHTS } from '../data/portfolioData'
+import { CAREER_ROLES, HIGHLIGHTS } from '../data/portfolioData'
 import { TechIcon } from '../utils/icons'
 
 const fadeUp = {
@@ -31,13 +31,13 @@ export default function About() {
           <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, margin: '-80px' }} variants={fadeUp} custom={0}>
             <div className="card card--interactive card--top-accent" style={{ padding: '36px 32px' }}>
               <p style={{ fontSize: 'clamp(15px, 1.2vw, 17px)', lineHeight: 1.85, color: 'var(--color-text)', marginBottom: 20, textShadow: '0 1px 2px rgba(0,0,0,0.40), 0 0 8px rgba(0,0,0,0.25)' }}>
-                I am Deepak Arya, a Full Stack Developer, Android &amp; iOS App Developer, and Artificial Intelligence &amp; Machine Learning student with a strong interest in web development, mobile apps, software engineering, and modern technologies.
+                I am Deepak Arya, a B.Tech graduate in Artificial Intelligence and Machine Learning from Ambalika Institute of Management and Technology with 6 months of freelance Full Stack Development experience.
               </p>
               <p style={{ fontSize: 'clamp(15px, 1.2vw, 17px)', lineHeight: 1.85, color: 'var(--color-text)', marginBottom: 20, textShadow: '0 1px 2px rgba(0,0,0,0.40), 0 0 8px rgba(0,0,0,0.25)' }}>
-                I enjoy building scalable applications, creating responsive user interfaces, developing backend APIs with Node.js and Python, designing databases with MongoDB and MySQL, and crafting cross-platform mobile apps — solving real-world problems through technology.
+                I build modern web applications, backend systems, AI-powered applications, and developer tools using JavaScript, React, Node.js, Python, FastAPI, MongoDB, and LLM APIs.
               </p>
               <p style={{ fontSize: 'clamp(15px, 1.2vw, 17px)', lineHeight: 1.85, color: 'var(--color-text)', textShadow: '0 1px 2px rgba(0,0,0,0.40), 0 0 8px rgba(0,0,0,0.25)' }}>
-                My goal is to become a highly skilled software engineer and contribute to impactful products while continuously learning new technologies.
+                Interested in building practical software products with AI integration and contributing to reliable, scalable engineering teams.
               </p>
             </div>
           </motion.div>
@@ -63,6 +63,28 @@ export default function About() {
             ))}
           </motion.div>
         </div>
+
+        {/* Career Roles */}
+        <motion.div
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: '-60px' }}
+          variants={fadeUp}
+          style={{ marginTop: 32 }}
+        >
+          <div className="card" style={{ padding: '22px 24px' }}>
+            <h3 style={{ fontSize: 15, fontWeight: 700, fontFamily: 'var(--font-heading)', color: 'var(--color-primary-soft)', marginBottom: 14 }}>
+              Roles &amp; Positioning
+            </h3>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
+              {CAREER_ROLES.map((role) => (
+                <span key={role} className="tag">
+                  {role}
+                </span>
+              ))}
+            </div>
+          </div>
+        </motion.div>
       </div>
 
       <style>{`

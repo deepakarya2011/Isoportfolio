@@ -3,15 +3,19 @@
 export const PROFILE = {
   name: 'Deepak Arya',
   initials: 'DA',
+  headline: 'Full Stack Developer | AI Integration | Software Engineer',
   roles: [
-    'Full Stack Developer',
-    'MERN Stack Developer',
-    'Android & iOS App Developer',
-    'AI & ML Student',
-    'Problem Solver',
+    'Full Stack Developer + AI Integration',
+    'Frontend Developer + AI Integration',
+    'Backend Developer (Node.js, Express.js) + AI Integration',
+    'Web Developer',
+    'Software Engineer',
+    'AI Integration Developer',
+    'AI Application Developer',
+    'React.js Developer',
   ],
   description:
-    'Passionate Full Stack Developer with experience building modern web and mobile applications using React.js, React Native, Node.js, Express.js, MongoDB, MySQL and Python. Currently pursuing B.Tech in Artificial Intelligence & Machine Learning while developing real-world projects and continuously improving development skills.',
+    'B.Tech graduate in Artificial Intelligence and Machine Learning with 6 months of freelance Full Stack Development experience. I build modern web applications, backend systems, AI-powered applications, and developer tools using JavaScript, React, Node.js, Python, and LLM APIs. Interested in building practical software products with AI integration.',
   email: 'deepakarya20112000@gmail.com',
   location: 'Lucknow, Uttar Pradesh, India',
   resumeUrl: '/Resume/deepak-arya.pdf',
@@ -27,173 +31,340 @@ export const SOCIAL_LINKS = {
 
 export const GITHUB_USERNAME = 'deepakarya2011'
 
-// Desktop nav — primary links only
+// Desktop nav — primary links
 export const NAV_LINKS = [
   { label: 'Home', href: '#home' },
+  { label: 'About', href: '#about' },
   { label: 'Skills', href: '#skills' },
   { label: 'Projects', href: '#projects' },
   { label: 'Experience', href: '#experience' },
   { label: 'Contact', href: '#contact' },
 ]
 
-// Hamburger menu — secondary links
+// Secondary links (hamburger / mobile menu)
 export const HAMBURGER_LINKS = [
-  { label: 'About', href: '#about' },
   { label: 'Education', href: '#education' },
   { label: 'Certificates', href: '#certificates' },
 ]
 
+export const CAREER_ROLES = [
+  'Full Stack Developer + AI Integration',
+  'Frontend Developer + AI Integration',
+  'Backend Developer (Node.js, Express.js) + AI Integration',
+  'Web Developer',
+  'Software Engineer',
+  'AI Integration Developer',
+  'AI Application Developer',
+  'React.js Developer',
+]
+
 export const HERO_TECH_ICONS = [
   'react',
-  'reactnative',
   'node',
-  'mongodb',
-  'javascript',
   'python',
-  'mysql',
+  'javascript',
+  'mongodb',
+  'fastapi',
+  'gemini',
   'git',
-  'github',
 ]
 
 export const HIGHLIGHTS = [
-  { title: 'Full Stack Development', icon: 'layers' },
-  { title: 'Android & iOS App Development', icon: 'android' },
-  { title: 'REST API Development', icon: 'api' },
-  { title: 'Database Design', icon: 'database' },
+  { title: 'Full Stack Web Apps', icon: 'layers' },
+  { title: 'AI & LLM Integration', icon: 'brain' },
+  { title: 'REST APIs & Backend', icon: 'api' },
+  { title: 'Desktop Developer Tools', icon: 'desktop' },
   { title: 'Responsive UI Design', icon: 'device' },
   { title: 'Problem Solving', icon: 'puzzle' },
-  { title: 'Team Collaboration', icon: 'users' },
 ]
 
 export const SKILL_GROUPS = [
   {
+    category: 'Languages',
+    accent: '#38bdf8',
+    skills: [
+      { name: 'JavaScript (ES6+)', icon: 'javascript' },
+      { name: 'HTML5', icon: 'html5' },
+      { name: 'CSS3', icon: 'css3' },
+      { name: 'Python', icon: 'python' },
+    ],
+  },
+  {
+    category: 'AI Integration',
+    accent: '#a78bfa',
+    skills: [
+      { name: 'LLM APIs (OpenAI, Google Gemini, Anthropic Claude)', icon: 'brain' },
+      { name: 'Prompt Engineering', icon: 'sparkles' },
+      { name: 'AI-powered Features', icon: 'robot' },
+      { name: 'Local LLM', icon: 'ollama' },
+    ],
+  },
+  {
     category: 'Frontend',
+    accent: '#60a5fa',
     skills: [
       { name: 'React.js', icon: 'react' },
       { name: 'React Native', icon: 'reactnative' },
-      { name: 'JavaScript', icon: 'javascript' },
-      { name: 'HTML5', icon: 'html5' },
-      { name: 'CSS3', icon: 'css3' },
       { name: 'Bootstrap', icon: 'bootstrap' },
+      { name: 'React Router', icon: 'reactrouter' },
       { name: 'Responsive Design', icon: 'device' },
+      { name: 'DOM Manipulation', icon: 'code' },
     ],
   },
   {
     category: 'Backend',
+    accent: '#22d3ee',
     skills: [
       { name: 'Node.js', icon: 'node' },
       { name: 'Express.js', icon: 'express' },
-      { name: 'Python', icon: 'python' },
       { name: 'REST APIs', icon: 'api' },
+      { name: 'JWT Authentication', icon: 'jwt' },
+      { name: 'Authentication & Authorization', icon: 'shield' },
+      { name: 'FastAPI', icon: 'fastapi' },
     ],
   },
   {
     category: 'Database',
+    accent: '#34d399',
     skills: [
       { name: 'MongoDB', icon: 'mongodb' },
-      { name: 'MySQL', icon: 'mysql' },
-      { name: 'Mongoose', icon: 'database' },
       { name: 'MongoDB Atlas', icon: 'database' },
-      { name: 'SQL', icon: 'database' },
-    ],
-  },
-  {
-    category: 'Mobile',
-    skills: [
-      { name: 'React Native', icon: 'reactnative' },
-      { name: 'Android', icon: 'android' },
-      { name: 'iOS', icon: 'ios' },
-      { name: 'Cross-Platform Apps', icon: 'device' },
     ],
   },
   {
     category: 'Tools',
+    accent: '#60a5fa',
     skills: [
       { name: 'Git', icon: 'git' },
       { name: 'GitHub', icon: 'github' },
-      { name: 'Postman', icon: 'postman' },
-      { name: 'Vercel', icon: 'vercel' },
       { name: 'VS Code', icon: 'vscode' },
+      { name: 'Postman', icon: 'postman' },
+      { name: 'Cloudinary', icon: 'cloudinary' },
+      { name: 'Vercel', icon: 'vercel' },
+      { name: 'Railway', icon: 'railway' },
+      { name: 'Render', icon: 'render' },
     ],
   },
   {
-    category: 'Other',
+    category: 'Concepts',
+    accent: '#a78bfa',
     skills: [
-      { name: 'Data Structures', icon: 'dsa' },
-      { name: 'OOP Concepts', icon: 'oop' },
+      { name: 'CRUD Operations', icon: 'database' },
       { name: 'API Integration', icon: 'api' },
+      { name: 'Role-Based Access Control (RBAC)', icon: 'shield' },
+      { name: 'Real-Time Communication (Socket.IO)', icon: 'socketio' },
+      { name: 'Client-Server Architecture', icon: 'server' },
+      { name: 'Version Control', icon: 'git' },
+      { name: 'Object-Oriented Programming (OOP)', icon: 'oop' },
+      { name: 'Data Structures & Algorithms (Basic)', icon: 'dsa' },
       { name: 'Problem Solving', icon: 'puzzle' },
     ],
   },
 ]
 
-// Projects ordered: strongest first
-export const PROJECTS = [
+// Featured Projects — ordered strongest and newest first (no duplicates)
+export const FEATURED_PROJECTS = [
   {
-    id: 'chat-app',
-    title: 'FlixerChat — Real-Time Chat App',
+    id: 'codaryai-ide',
+    title: 'CodAryAI IDE',
+    type: 'Desktop App',
+    platform: 'Desktop Software',
     description:
-      'A modern real-time chat platform with JWT authentication, Socket.IO messaging, responsive UI, and a seamless communication experience built on the full MERN stack.',
-    tech: ['React.js', 'Node.js', 'Socket.IO', 'MongoDB'],
-    github: 'https://github.com/deepakarya2011',
-    demo: 'https://flixerchat.vercel.app/',
-    accent: '#FF8A00',
-    thumbnail: '/Project thumbnails/Real-Time Chat Application.webp',
+      'AI-powered local-first desktop coding IDE with Electron, React, TypeScript, Monaco Editor, SQLite, AI providers, agent modes, integrated terminal, Git tools, and live preview.',
+    highlight:
+      'Local-first AI coding environment with file operations, terminal, Git integration, and multiple AI providers.',
+    tech: [
+      'Electron',
+      'React',
+      'TypeScript',
+      'Monaco Editor',
+      'SQLite',
+      'AI Agents',
+      'Ollama',
+      'OpenAI',
+      'Gemini',
+    ],
+    github: 'https://github.com/deepakarya2011/CodaryAI-IDE',
+    demo: null,
+    motif: { icon: 'terminal', label: 'LOCAL-FIRST AI IDE', accent: '#38bdf8' },
+  },
+  {
+    id: 'meetdoc-ai',
+    title: 'MeetDoc AI',
+    type: 'Web App',
+    platform: 'Web Application',
+    description:
+      'AI-powered meeting and video conferencing platform with LiveKit video calling, real-time transcription, meeting history, summaries, action items, and Gemini-powered meeting intelligence.',
+    highlight:
+      'Real-time meeting transcription in English, Hindi, and Roman-script Hinglish, plus AI summaries and cross-meeting Q&A.',
+    tech: [
+      'React',
+      'Node.js',
+      'Express',
+      'MongoDB',
+      'Python',
+      'FastAPI',
+      'WebSockets',
+      'LiveKit',
+      'Whisper',
+      'Gemini',
+    ],
+    github: 'https://github.com/deepakarya2011/MeetDoc-AI',
+    demo: 'https://meetdocuflix-ai.vercel.app/dashboard',
+    motif: { icon: 'video', label: 'AI MEETING INTELLIGENCE', accent: '#8b5cf6' },
+  },
+  {
+    id: 'motionaryai',
+    title: 'MotionaryAI',
+    type: 'Desktop App',
+    platform: 'Windows Desktop Software',
+    description:
+      'Windows desktop motion graphics studio for importing, previewing, and rendering HTML/CSS/JavaScript animations with Chromium, Playwright, and FFmpeg. Optional AI-assisted generation.',
+    highlight:
+      'Desktop motion-graphics workflow with timeline preview and video rendering.',
+    licenseNote:
+      'Custom repository license — not open-source. Refer to the repository for license terms.',
+    tech: [
+      'Python',
+      'PySide6',
+      'Qt WebEngine',
+      'Playwright',
+      'FFmpeg',
+      'Gemini',
+      'OpenRouter',
+    ],
+    github: 'https://github.com/deepakarya2011/MotionaryAI',
+    demo: null,
+    motif: { icon: 'film', label: 'DESKTOP MOTION STUDIO', accent: '#22d3ee' },
+  },
+  {
+    id: 'datasentinel-ai',
+    title: 'DataSentinel AI',
+    type: 'Web App',
+    platform: 'Web Application',
+    description:
+      'Data management and ETL web application built with a React and Vite frontend and backend integration, focused on structured data extraction, validation, cleaning, and reporting workflows.',
+    highlight:
+      'Structured ETL and data validation interface with frontend and backend integration.',
+    tech: ['React', 'Vite', 'SQL', 'ETL', 'Data Validation'],
+    github: 'https://github.com/deepakarya2011/datasentinel',
+    demo: 'https://mydatasentinel.vercel.app/',
+    motif: { icon: 'database', label: 'ETL & DATA VALIDATION', accent: '#3b82f6' },
+  },
+  {
+    id: 'sharedrop',
+    title: 'ShareDrop — File Sharing Application',
+    shortTitle: 'ShareDrop',
+    type: 'Web App',
+    platform: 'Web Application',
+    description:
+      'Web-based file-sharing frontend application built with React and Vite for a clean, browser-based file upload and sharing experience.',
+    highlight: 'Lightweight React/Vite interface for sharing files online.',
+    tech: ['React', 'Vite', 'Frontend', 'File Sharing'],
+    github: 'https://github.com/deepakarya2011/FilesharingFrontend',
+    demo: 'https://mysharedrop.vercel.app/',
+    motif: { icon: 'upload', label: 'WEB FILE SHARING', accent: '#FF8A00' },
   },
   {
     id: 'careerconnect',
     title: 'CareerConnect Job Portal',
+    shortTitle: 'CareerConnect',
+    type: 'Web App',
+    platform: 'Web Application',
     description:
-      'A full-stack job portal platform where users can browse job listings, search jobs by location and role, and view detailed job information. Backend APIs developed using Node.js and Express with MongoDB integration.',
-    tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
-    github: 'https://github.com/deepakarya2011',
+      'Full-stack job portal built with React, Node.js, Express, and MongoDB. Users can browse job listings, search by role or location, and view detailed job information.',
+    highlight: 'End-to-end MERN stack job listing, search, and details workflow.',
+    tech: ['React', 'Node.js', 'Express', 'MongoDB', 'REST APIs'],
+    github: null,
     demo: 'https://careerconnectfrontend.vercel.app/',
-    accent: '#FF9D1A',
-    thumbnail: '/Project thumbnails/CareerConnect Job Portal.webp',
+    motif: { icon: 'briefcase', label: 'MERN JOB PORTAL', accent: '#FF8A00' },
+  },
+  {
+    id: 'ai-pdf-chatbot',
+    title: 'AI PDF Chatbot',
+    type: 'AI Tool',
+    platform: 'AI Application',
+    description:
+      'AI-powered PDF question-answering project that allows users to interact with document content through LLM API integration.',
+    highlight: 'Interactive document Q&A workflow powered by LLM integration.',
+    tech: ['Python', 'LLM APIs', 'PDF Q&A'],
+    github: null,
+    demo: null,
+    motif: { icon: 'filetext', label: 'DOCUMENT Q&A TOOL', accent: '#FF8A00' },
+  },
+  {
+    id: 'caparyai',
+    title: 'CaparyAI — Video Caption & Transcription Tool',
+    shortTitle: 'CaparyAI',
+    type: 'AI Tool',
+    platform: 'AI / Media Tool',
+    description:
+      'Video captioning and transcription workflow with ASR integration, language selection, and Hinglish transliteration support.',
+    highlight: 'Streamlined captioning pipeline with multilingual ASR and language selection.',
+    tech: ['Python', 'ASR', 'Transcription', 'Hinglish'],
+    github: 'https://github.com/deepakarya2011/CaparyAI',
+    demo: null,
+    motif: { icon: 'captions', label: 'VIDEO TRANSCRIPTION', accent: '#FF8A00' },
+  },
+]
+
+// Additional projects shown in the unified Projects grid
+export const OTHER_PROJECTS = [
+  {
+    id: 'flixerchat',
+    title: 'FlixerChat — Real-Time Chat App',
+    shortTitle: 'FlixerChat',
+    type: 'Web App',
+    description:
+      'Real-time chat platform with JWT authentication, Socket.IO messaging, and a responsive UI built on the MERN stack.',
+    tech: ['React.js', 'Node.js', 'Socket.IO', 'MongoDB'],
+    github: null,
+    demo: 'https://flixerchat.vercel.app/',
+    motif: { icon: 'chat', label: 'REAL-TIME CHAT APP', accent: '#FF8A00' },
   },
   {
     id: 'taskflow',
     title: 'TaskFlow Manager',
+    type: 'Web App',
     description:
-      'A task management application allowing users to create, update, delete, and manage tasks with an intuitive user experience and backend data storage.',
+      'Task management application supporting creating, updating, deleting, and tracking tasks with backend storage.',
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
-    github: 'https://github.com/deepakarya2011',
+    github: null,
     demo: 'https://aryatodolist.vercel.app/',
-    accent: '#FF9D1A',
-    thumbnail: '/Project thumbnails/TaskFlow Manager.webp',
+    motif: { icon: 'tasks', label: 'TASK MANAGEMENT', accent: '#FF8A00' },
   },
   {
     id: 'expense-tracker',
     title: 'Expense Tracker Pro',
+    type: 'Web App',
     description:
-      'A modern expense tracking application for managing income and expenses with secure CRUD operations and an analytics dashboard.',
+      'Expense tracking application for managing income and expenses with CRUD operations and an analytics view.',
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
-    github: 'https://github.com/deepakarya2011',
+    github: null,
     demo: 'https://expense-tracker-app-ruddy-ten.vercel.app/',
-    accent: '#FF8A00',
-    thumbnail: '/Project thumbnails/Expense Tracker Pro.webp',
+    motif: { icon: 'chart', label: 'FINANCE & ANALYTICS', accent: '#FF8A00' },
   },
   {
     id: 'ai-text-utility',
     title: 'AI Text Utility Tool',
+    type: 'Web App',
     description:
-      'A productivity web application providing text transformation, formatting, case conversion, word counting, and text analysis features.',
+      'Productivity web tool for text transformation, formatting, case conversion, word counting, and text analysis.',
     tech: ['React.js', 'JavaScript', 'CSS'],
-    github: 'https://github.com/deepakarya2011',
-    demo: '#',
-    accent: '#FF9D1A',
-    thumbnail: '/Project thumbnails/AI Text Utility Tool.webp',
+    github: null,
+    demo: null,
+    motif: { icon: 'code', label: 'TEXT UTILITY TOOL', accent: '#FF8A00' },
   },
   {
     id: 'qr-generator',
     title: 'QR Code Generator',
+    type: 'Web App',
     description:
-      'A tool that generates QR codes instantly from user input with download functionality and a clean user interface.',
+      'Lightweight tool that generates downloadable QR codes from user input with a clean interface.',
     tech: ['Python', 'JavaScript', 'HTML', 'CSS'],
-    github: 'https://github.com/deepakarya2011',
-    demo: '#',
-    accent: '#FF9D1A',
-    thumbnail: '/Project thumbnails/QR Code Generator.webp',
+    github: null,
+    demo: null,
+    motif: { icon: 'qrcode', label: 'UTILITY GENERATOR', accent: '#FF8A00' },
   },
 ]
 
@@ -201,10 +372,10 @@ export const EDUCATION = [
   {
     degree: 'Bachelor of Technology (B.Tech)',
     field: 'Artificial Intelligence & Machine Learning',
-    school: "Dr. A.P.J Abdul Kalam Technical University (AKTU)",
-    period: 'Expected Graduation: 2026',
+    school: 'Ambalika Institute of Management and Technology (AKTU)',
+    period: 'Graduated: 2026',
     description:
-      'Focused on building strong fundamentals in AI/ML, data structures, algorithms and software engineering while shipping real-world full-stack projects.',
+      'Completed B.Tech in Artificial Intelligence & Machine Learning with a focus on AI/ML fundamentals, data structures, OOP, and practical full-stack software engineering.',
   },
   {
     degree: 'Higher Secondary Education (XII)',
@@ -234,28 +405,21 @@ export const EMAILJS_CONFIG = {
 
 export const EXPERIENCE = [
   {
-    id: 'mr-rishi-cms',
+    id: 'freelance-fullstack',
     role: 'Freelance Full Stack Developer',
-    company: 'Mr.Rishi (YouTube Creator)',
-    duration: 'March 2026 – Aug 2026',
+    duration: 'April 2026 – October 2026',
+    periodLength: '6 Months',
     employmentType: 'Freelance / Contract',
     status: 'Completed',
-    statusIcon: '✔',
     description:
-      'Worked directly with YouTube creator Mr.Rishi to design and develop a custom MERN Stack Content Management System (CMS) that streamlines the complete YouTube content production workflow. The platform helps manage video ideas, script writing, production progress, SEO planning, scheduling, and publishing from a single dashboard.',
+      'Worked as a freelance Full Stack Developer for 6 months building modern, responsive web applications and a custom MERN Stack Content Management System (CMS) to streamline content planning, script writing, production workflows, SEO management, and publishing from a unified dashboard.',
     responsibilities: [
-      'Gathered client requirements and converted them into a production-ready web application.',
-      'Designed and developed the complete frontend using React.js with a modern responsive UI.',
-      'Built scalable backend APIs using Node.js and Express.js.',
-      'Integrated MongoDB for secure and efficient data storage.',
-      'Implemented JWT Authentication with protected routes.',
-      'Developed a powerful Script Editor for writing and managing YouTube scripts.',
-      'Created a Content Planner to organize upcoming videos.',
-      'Built an end-to-end Video Workflow system: Idea → Script → Recording → Editing → SEO → Scheduled → Published',
-      'Added SEO Management including Title, Description, Tags, and Keywords.',
-      'Implemented Search, Filters, Labels, Categories, and Status Tracking.',
-      'Designed a fully responsive interface supporting Desktop, Tablet, and Mobile devices.',
-      'Added Dark Mode with smooth animations and modern user experience.',
+      'Gathered requirements and translated them into responsive, production-ready web interfaces.',
+      'Built full-stack features using React.js on the frontend and Node.js with Express.js on the backend.',
+      'Designed REST APIs and integrated MongoDB for structured application data storage.',
+      'Implemented JWT authentication, protected routes, and role-aware access flows.',
+      'Developed content planning, script editing, SEO management, and workflow status tracking features.',
+      'Built search, filtering, labels, and category management across desktop, tablet, and mobile viewports.',
     ],
     techStack: [
       'React.js',
@@ -271,24 +435,12 @@ export const EXPERIENCE = [
       'GitHub',
     ],
     highlights: [
-      'Real Client Project',
-      'MERN Stack',
       'Full Stack Development',
-      'Responsive Design',
-      'Authentication System',
-      'Content Management System',
+      'MERN Stack',
       'REST APIs',
-      'SEO Dashboard',
-      'Script Editor',
-      'Content Planner',
-      'Workflow Management',
-    ],
-    metrics: [
-      { label: 'Real Client', value: 1, suffix: '' },
-      { label: 'Days Development', value: 26, suffix: '' },
-      { label: 'Major Features', value: 10, suffix: '+' },
-      { label: 'Responsive', value: 100, suffix: '%' },
-      { label: 'Full Stack MERN', value: 1, suffix: '' },
+      'JWT Authentication',
+      'Responsive UI',
+      'CMS & Workflow Features',
     ],
   },
 ]
